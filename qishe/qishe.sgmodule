@@ -8,4 +8,4 @@
 妻社 = type=http-response,pattern=^https?:\/\/[\w-]+\.qsh\d+\.(?:com|cn|org\.cn)\/(?:source\/plugin\/qsts_app\/index\.php|mserver)\/,requires-body=true,max-size=-1,timeout=30,script-path=https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/qishe/qishe.js
 
 [MITM]
-hostname = %APPEND% *.qsh526215.org.cn, *.qsh526724.com
+hostname = %APPEND% *.qsh526215.org.cn, *.qsh526724.com,*.7she.com
