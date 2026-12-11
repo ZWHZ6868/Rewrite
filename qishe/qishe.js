@@ -1,12 +1,12 @@
 /*
  * 妻社 VIP解锁+去广告
- * @ios151
+ * @iosZWHZ6868
  *
  * [rewrite_local]
  * ^https?:\/\/[\w-]+\.qsh\d+\.(?:com|cn|org\.cn)\/(?:source\/plugin\/qsts_app\/index\.php|mserver)\/ url script-response-body https://raw.githubusercontent.com/ios151/Rewrite/refs/heads/main/qishe/qishe.js
  *
  * [mitm]
- * hostname = *.qsh526215.org.cn, *.qshe86.com,*.7she.com,*.qishegg57.com
+ * hostname = *.qsh526215.org.cn, *.qishe86.com,*.7she.com,*.qishegg57.com
  */
 
 const NAME = "妻社VIP";
